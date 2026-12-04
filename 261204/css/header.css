@@ -1,0 +1,172 @@
+:root {
+  --color-main: #8b5a2b;
+  --color-accent: #f2b544;
+  --color-background: #fff8ef;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray: #808080;
+  --header-offset: 6.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-offset);
+}
+
+body {
+  margin: 0;
+  padding-block-start: var(--header-offset);
+  background: var(--color-background);
+  color: var(--color-black);
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.site-header {
+  position: fixed;
+  z-index: 10;
+  inset-block-start: 0;
+  inset-inline: 0;
+  background: var(--color-white);
+  border-block-end: 1px solid var(--color-gray);
+}
+
+.site-header__inner {
+  width: min(72rem, calc(100% - 2rem));
+  min-height: 6.5rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.site-header__brand {
+  color: var(--color-main);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem 1.1rem;
+  min-width: 0;
+}
+
+.site-nav__link,
+.site-nav__link--current,
+.site-nav__link--button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.35rem;
+  color: var(--color-black);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.site-nav__link:hover,
+.site-nav__link--current:hover,
+.site-nav__link--current {
+  color: var(--color-main);
+  text-decoration: underline;
+  text-decoration-thickness: 0.12rem;
+  text-underline-offset: 0.35rem;
+}
+
+.site-nav__link--button {
+  padding-inline: 1.2rem;
+  border-radius: 99rem;
+  background: var(--color-main);
+  color: var(--color-white);
+}
+
+.site-nav__link--button:hover {
+  background: var(--color-accent);
+  color: var(--color-black);
+}
+
+.home-hero__inner,
+.about-band__inner,
+.bread-section__inner,
+.voice-section__inner,
+.updates-grid,
+.reservation-shell,
+.price-section__inner,
+.staff-section__inner,
+.access-section__inner,
+.site-footer__inner {
+  width: min(72rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.reservation-shell,
+.price-section__inner,
+.access-section__inner {
+  width: min(48rem, calc(100% - 2rem));
+}
+
+.bread-section,
+.voice-section,
+.updates-section,
+.reservation-section,
+.price-section,
+.staff-section,
+.access-section {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  scroll-margin-block-start: var(--header-offset);
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --header-offset: 9rem;
+  }
+
+  .site-header__inner {
+    min-height: var(--header-offset);
+    padding-block: 0.65rem;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 0.15rem 0.45rem;
+  }
+
+  .site-nav__link,
+  .site-nav__link--current,
+  .site-nav__link--button {
+    min-height: 2.25rem;
+    padding-inline: 0.35rem;
+    font-size: 0.92rem;
+  }
+
+  .site-nav__link--button {
+    padding-inline: 0.8rem;
+  }
+}
+
+@media (max-width: 23rem) {
+  :root {
+    --header-offset: 10.5rem;
+  }
+
+  .site-nav {
+    justify-content: space-around;
+    width: 100%;
+  }
+}
