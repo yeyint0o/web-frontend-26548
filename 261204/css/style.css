@@ -2,12 +2,13 @@
 :root {
   --color-main: #8b5a2b;
   --color-accent: #f2b544;
+  --color-accent-dark: #d99c3a;
   --color-background: #fff8ef;
   --color-white: #ffffff;
   --color-black: #000000;
   --color-gray: #808080;
   --header-offset: 6.5rem;
-  --hero-art: rgba(0, 0, 0, 0.25);
+  --color-shadow: rgba(0, 0, 0, 0.25);
 }
 
 * {
@@ -34,8 +35,8 @@ body {
   z-index: 10;
   inset-block-start: 0;
   inset-inline: 0;
-  background: var(--color-white);
-  border-block-end: 1px solid var(--color-gray);
+  background: var(--color-main);
+  box-shadow: 0 0.25rem 1.5rem var(--color-shadow);
 }
 
 .site-header__inner {
@@ -49,7 +50,7 @@ body {
 }
 
 .site-header__brand {
-  color: var(--color-main);
+  color: var(--color-white);
   font-size: 2rem;
   font-weight: 700;
   text-decoration: none;
@@ -71,7 +72,7 @@ body {
   justify-content: center;
   min-height: 2.75rem;
   padding: 0.45rem 0.35rem;
-  color: var(--color-black);
+  color: var(--color-white);
   font-weight: 600;
   text-decoration: none;
   overflow-wrap: anywhere;
@@ -80,7 +81,7 @@ body {
 .site-header-nav__link:hover,
 .site-header-nav__link--current:hover,
 .site-header-nav__link--current {
-  color: var(--color-main);
+  color: var(--color-accent);
   text-decoration: underline;
   text-decoration-thickness: 0.12rem;
   text-underline-offset: 0.35rem;
@@ -89,13 +90,14 @@ body {
 .site-header-nav__link--button {
   padding-inline: 1.2rem;
   border-radius: 99rem;
-  background: var(--color-main);
+  background: var(--color-accent);
   color: var(--color-white);
 }
 
 .site-header-nav__link--button:hover {
-  background: var(--color-accent);
-  color: var(--color-black);
+  background: var(--color-accent-dark);
+  color: var(--color-white);
+  text-decoration: none;
 }
 
 .home-hero__inner,
@@ -188,13 +190,12 @@ body {
   text-align: left;
 }
 
-.home-hero__eyebrow,
-.section-kicker {
+.home-hero__eyebrow {
   margin: 0 0 0.65rem;
-  color: var(--color-main);
+  color: var(--color-accent);
   font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  font-weight: bold;
+  letter-spacing: 0.2em;
 }
 
 .home-hero__title {
@@ -223,7 +224,7 @@ body {
   padding: 0.7rem 1.6rem;
   border: 0;
   border-radius: 99rem;
-  background: var(--color-main);
+  background: var(--color-accent);
   color: var(--color-white);
   font: inherit;
   font-weight: 700;
@@ -233,8 +234,7 @@ body {
 
 .home-hero__button:hover,
 .reservation-form__submit:hover {
-  background: var(--color-accent);
-  color: var(--color-black);
+  background: var(--color-accent-dark);
 }
 
 .home-hero__art {
@@ -245,9 +245,9 @@ body {
   align-items: flex-end;
   overflow: hidden;
   border-radius: 1.5rem;
-  background: var(--color-main);
+  background: var(--color-accent);
   color: var(--color-white);
-  box-shadow: 0 0.5rem 1.5rem var(--hero-art);
+  box-shadow: 0 0.5rem 1.5rem var(--color-shadow);
 }
 
 .home-hero__art-label {
@@ -266,19 +266,39 @@ body {
   width: min(45%, 11rem);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: var(--color-accent);
+  background: var(--color-main);
 }
 
 .bread-section,
 .staff-section {
-  background: var(--color-white);
+  background: var(--color-background);
 }
 
+.price-section__box {
+  color: var(--color-white);
+  background: var(--color-accent);
+  border-radius: 1.5rem;
+  padding: 0.5rem 1rem;
+  margin-left: 12rem;
+  margin-right: 12rem;
+}
+
+.bread-section__title,
 .section-title {
   margin: 0;
   color: var(--color-main);
   font-size: clamp(1.6rem, 3vw, 2.15rem);
   line-height: 1.4;
+  text-align: center;
+}
+
+.price-section__title {
+  color: var(--color-white);
+}
+
+.bread-section__intro {
+  max-width: 42rem;
+  margin: 0.8rem auto 2rem;
   text-align: center;
 }
 
@@ -367,23 +387,25 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border: 1px solid var(--color-gray);
   border-radius: 1rem;
-  background: var(--color-white);
+  background: var(--color-accent);
 }
 
 .voice-card__quote {
   margin: 0;
+  color: var(--color-white);
+  font-size: 1.2rem;
+  font-weight: 500;
 }
 
 .voice-card__byline {
   margin: 1.25rem 0 0;
-  color: var(--color-gray);
+  color: var(--color-main);
   text-align: right;
 }
 
 .updates-section {
-  background: var(--color-white);
+  background: var(--color-background);
 }
 
 .updates-grid {
@@ -423,14 +445,17 @@ body {
 
 .faq-item {
   margin-block-start: 0.75rem;
-  border: 1px solid var(--color-gray);
   border-radius: 0.5rem;
-  background: var(--color-background);
+  background: var(--color-accent);
+}
+
+.faq-item:hover {
+  background: var(--color-accent-dark);
 }
 
 .faq-item__question {
   padding: 0.8rem 1rem;
-  color: var(--color-main);
+  color: var(--color-white);
   font-weight: 700;
   cursor: pointer;
 }
@@ -438,6 +463,7 @@ body {
 .faq-item__answer {
   margin: 0;
   padding: 0 1rem 1rem;
+  color: var(--color-white);
 }
 
 .reservation-section {
@@ -483,6 +509,11 @@ body {
 
 .reservation-form__submit {
   width: 100%;
+}
+
+.reservation-form__control:focus {
+  outline: 0.15rem solid var(--color-accent);
+  outline-offset: 0.15rem;
 }
 
 .about-band {
