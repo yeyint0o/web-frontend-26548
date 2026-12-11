@@ -65,9 +65,7 @@ body {
   min-width: 0;
 }
 
-.site-header-nav__link,
-.site-header-nav__link--current,
-.site-header-nav__link--button {
+.site-header-nav__link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -95,7 +93,7 @@ body {
   color: var(--color-white);
 }
 
-.site-nav__link--button:hover {
+.site-header-nav__link--button:hover {
   background: var(--color-accent);
   color: var(--color-black);
 }
@@ -149,9 +147,7 @@ body {
     gap: 0.15rem 0.45rem;
   }
 
-  .site-header-nav__link,
-  .site-header-nav__link--current,
-  .site-header-nav__link--button {
+  .site-header-nav__link {
     min-height: 2.25rem;
     padding-inline: 0.35rem;
     font-size: 0.92rem;
@@ -310,8 +306,7 @@ body {
   margin-block-start: 2rem;
 }
 
-.bread-section__grid__card,
-.bread-section__grid__card--featured {
+.bread-card {
   position: relative;
   min-width: 0;
   padding: 1rem;
@@ -320,11 +315,11 @@ body {
   background: var(--color-background);
 }
 
-.bread-section__grid__card--featured {
+.bread-card--featured {
   border: 3px solid var(--color-accent);
 }
 
-.bread-section__grid__card__badge {
+.bread-card__badge {
   position: absolute;
   z-index: 1;
   inset-block-start: 0.6rem;
@@ -337,25 +332,25 @@ body {
   font-weight: 700;
 }
 
-.bread-section__grid__card__color {
+.bread-card__color {
   min-height: 9rem;
   margin-block-end: 1rem;
   border-radius: 0.7rem;
   background: var(--color-accent);
 }
 
-.bread-section__grid__card__name {
+.bread-card__name {
   margin: 0;
   color: var(--color-main);
   font-size: 1.2rem;
 }
 
-.bread-section__grid__card__description {
+.bread-card__description {
   min-height: 3.5em;
   margin: 0.4rem 0;
 }
 
-.bread-section__grid__card__price {
+.bread-card__price {
   margin: 0.6rem 0 0;
   font-weight: 700;
   text-align: right;
@@ -469,8 +464,7 @@ body {
   font-weight: 700;
 }
 
-.reservation-form__control,
-.reservation-form__control--message {
+.reservation-form__control {
   width: 100%;
   min-width: 0;
   min-height: 2.9rem;
@@ -519,9 +513,7 @@ body {
 }
 
 .price-table__heading,
-.price-table__heading--price,
-.price-table__cell,
-.price-table__cell--price {
+.price-table__cell {
   padding: 0.8rem 0.5rem;
   border-block-end: 1px solid var(--color-gray);
   text-align: left;
