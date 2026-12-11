@@ -49,7 +49,7 @@ body {
 
 .site-header__brand {
   color: var(--color-main);
-  font-size: 1.25rem;
+  font-size: 2rem;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -250,6 +250,7 @@ body {
   border-radius: 1.5rem;
   background: var(--color-main);
   color: var(--color-white);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25);
 }
 
 .home-hero__art-label {
