@@ -623,6 +623,11 @@ body {
 
 @media (max-width: 54rem) {
 
+  .notice-panel__title,
+  .faq-panel__title {
+    text-align: center;
+  }
+
   .bread-section__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -637,6 +642,12 @@ body {
 }
 
 @media (max-width: 38rem) {
+  .price-section__box {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
   .home-hero__inner {
     grid-template-columns: minmax(0, 1fr);
   }
