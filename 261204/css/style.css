@@ -256,8 +256,8 @@ body {
 .home-hero__art-label {
   position: relative;
   z-index: 1;
-  max-width: 12rem;
-  font-size: clamp(1.4rem, 3vw, 2rem);
+  max-width: 18rem;
+  font-size: clamp(1.2rem, 2.4vw, 1.8rem);
   font-weight: 700;
   line-height: 1.4;
 }
